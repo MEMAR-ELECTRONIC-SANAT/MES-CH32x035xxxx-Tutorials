@@ -28,21 +28,6 @@
 
 [Download English PDF](./MES-CH32X035C8T6_Hardware_Design_Guide-EN%20v1_6%20.pdf)
 
-## 🖼️ تصاویر و دیاگرام‌های راهنما
-
-تصاویر زیر از پوشه [Images](./Images/) مخزن انتخاب شده‌اند و در این README نمایش داده می‌شوند.
-
-| تصویر | تصویر |
-|---|---|
-| ![CH32X035 guide image 0](./Images/sshot-0.jpg) | ![CH32X035 guide image 1](./Images/sshot-1.jpg) |
-| ![CH32X035 guide image 2](./Images/sshot-2.jpg) | ![CH32X035 guide image 3](./Images/sshot-3.jpg) |
-| ![CH32X035 guide image 4](./Images/sshot-4.jpg) | ![CH32X035 guide image 5](./Images/sshot-5.jpg) |
-| ![CH32X035 guide image 6](./Images/sshot-6.jpg) | ![CH32X035 guide image 7](./Images/sshot-7.jpg) |
-| ![CH32X035 guide image 8](./Images/sshot-8.jpg) | ![CH32X035 guide image 9](./Images/sshot-9.jpg) |
-| ![CH32X035 guide image 10](./Images/sshot-10.jpg) | ![CH32X035 guide image 11](./Images/sshot-11.jpg) |
-
-[مشاهده همه تصاویر در پوشه Images](./Images/)
-
 ## 🎯 موضوعات مستند
 
 این راهنما موضوعات مرتبط با طراحی سخت‌افزار میکروکنترلر را پوشش می‌دهد، از جمله:
@@ -97,6 +82,21 @@ MES-CH32x035xxxx-Tutorials/
 - تصاویر این مخزن برای تکمیل توضیحات فایل‌های PDF ارائه شده‌اند؛ برای جزئیات کامل به نسخه فارسی یا انگلیسی مستند مراجعه کنید.
 
 ---
+
+## 🖼️ تصاویر و دیاگرام‌های راهنما
+
+تصاویر زیر از پوشه [Images](./Images/) مخزن انتخاب شده‌اند و در این README نمایش داده می‌شوند.
+
+| تصویر | تصویر |
+|---|---|
+| ![CH32X035 guide image 0](./Images/sshot-0.jpg) | ![CH32X035 guide image 1](./Images/sshot-1.jpg) |
+| ![CH32X035 guide image 2](./Images/sshot-2.jpg) | ![CH32X035 guide image 3](./Images/sshot-3.jpg) |
+| ![CH32X035 guide image 4](./Images/sshot-4.jpg) | ![CH32X035 guide image 5](./Images/sshot-5.jpg) |
+| ![CH32X035 guide image 6](./Images/sshot-6.jpg) | ![CH32X035 guide image 7](./Images/sshot-7.jpg) |
+| ![CH32X035 guide image 8](./Images/sshot-8.jpg) | ![CH32X035 guide image 9](./Images/sshot-9.jpg) |
+| ![CH32X035 guide image 10](./Images/sshot-10.jpg) | ![CH32X035 guide image 11](./Images/sshot-11.jpg) |
+
+[مشاهده همه تصاویر در پوشه Images](./Images/)
 
 ## تهیه و تدوین
 
