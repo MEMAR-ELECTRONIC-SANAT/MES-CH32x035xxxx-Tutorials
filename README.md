@@ -50,6 +50,21 @@
 - **WCH Standard Peripheral Library** – کتابخانه استاندارد راه‌اندازی و کنترل peripheralها
 - نرم‌افزار طراحی شماتیک و PCB، متناسب با نیاز پروژه
 
+## 🔗 منابع، ابزارها و عیب‌یابی سریع
+
+### جدول ۹-۱ — منابع رسمی WCH
+
+| منبع | توضیح | لینک |
+|---|---|---|
+| دیتاشیت CH32X035DS0 (V2.3) | مرجع مشخصات و مقادیر الکتریکی | [صفحه دیتاشیت](https://www.wch.cn/downloads/CH32X035DS0_PDF.html) |
+| دفترچه مرجع CH32X035RM | جزئیات رجیسترها و عملکردهای MCU | [صفحه Reference Manual](https://www.wch.cn/downloads/CH32X035RM_PDF.html) |
+| بسته EVT (مثال‌ها + کتابخانه) | مثال‌های نرم‌افزاری و کتابخانه پایه | [دانلود CH32X035EVT](https://www.wch.cn/downloads/CH32X035EVT_ZIP.html) |
+| MounRiver Studio | محیط توسعه مبتنی بر GCC | [وب‌سایت MounRiver](https://www.mounriver.com/) |
+| WCH-Link و WCH-LinkUtility | پروگرام و دیباگ از طریق SDI؛ ابزارهای مرتبط در بسته‌های رسمی WCH | [ابزارهای WCH](https://www.wch-ic.com/downloads/category/30.html?page=3) |
+| گیت‌هاب openwch/ch32x035 | مثال‌ها، PIOC و اخبار/به‌روزرسانی‌های پروژه | [مخزن GitHub](https://github.com/openwch/ch32x035) |
+| WCHISPTool | ابزار رسمی پروگرام MCU از طریق USB یا UART، شامل خانواده CH32X03x | [دانلود WCHISPTool](https://www.wch-ic.com/downloads/WCHISPTool_Setup_exe.html) |
+| wchisp | ابزار متن‌باز ISP مبتنی بر Rust؛ مناسب USB/UART ISP و جدا از WCH-Link | [مخزن ch32-rs/wchisp](https://github.com/ch32-rs/wchisp) |
+
 ## 📂 ساختار مخزن
 
 ```
