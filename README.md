@@ -14,7 +14,7 @@
 - زبان: فارسی
 - قالب: PDF
 
-[دریافت فایل PDF](./MES-CH32X035C8T6_Hardware_Design_Guide-FA%20v1_6.pdf)
+[دریافت فایل PDF](./MES-CH32X035C8T6_Hardware_Design_Guide-FA%20v1_6%20.pdf)
 
 ## 🖼️ تصاویر و دیاگرام‌ها
 
@@ -40,7 +40,7 @@
 
 - **MounRiver Studio** – محیط توسعه و برنامه‌نویسی
 - **WCH-Link** – ابزار پروگرام و دیباگ
-- **WCH Standard Peripheral Library** – کتابخانه استاندارد راه‌اندازی و کنترل периферال‌ها
+- **WCH Standard Peripheral Library** – کتابخانه استاندارد راه‌اندازی و کنترل peripheralها
 - نرم‌افزار طراحی شماتیک و PCB، متناسب با نیاز پروژه
 
 ## 📂 ساختار مخزن
@@ -49,7 +49,7 @@
 MES-CH32x035xxxx-Tutorials/
 │
 ├── README.md
-├── MES-CH32X035C8T6_Hardware_Design_Guide-FA v1_6.pdf
+├── MES-CH32X035C8T6_Hardware_Design_Guide-FA v1_6 .pdf
 │
 └── Images/
     └── تصاویر و دیاگرام‌های مرتبط با راهنما
