@@ -2,6 +2,8 @@
 
 <div dir="rtl">
 
+[🇮🇷 فارسی](./README.md) | [🇬🇧 English](./README_EN.md)
+
 این مخزن شامل مستندات و منابع فارسی و انگلیسی مرتبط با طراحی سخت‌افزار و استفاده از میکروکنترلر **CH32X035C8T6** است. هدف، ارائه مرجعی کاربردی برای بررسی معماری و پایه‌ها، طراحی مدار و پیاده‌سازی سخت‌افزار در پروژه‌های الکترونیکی و صنعتی است.
 
 </div>
@@ -67,6 +69,7 @@
 ```
 MES-CH32x035xxxx-Tutorials/
 ├── README.md
+├── README_EN.md
 ├── MES-CH32X035C8T6_Hardware_Design_Guide-FA v1_6 .pdf
 ├── MES-CH32X035C8T6_Hardware_Design_Guide-EN v1_6 .pdf
 └── Images/
@@ -100,12 +103,13 @@ MES-CH32x035xxxx-Tutorials/
 
 ## تهیه و تدوین
 
-**معمار الکترونیک صنعت**  
-**MEMAR ELECTRONIC SANAT (MES)**
+**معمار الکترونیک صنعت**\\
+ **MEMAR ELECTRONIC SANAT (MES)**
 
 همراه شما در مسیر طراحی و ساخت مدارهای مطمئن
 
+طراحی و توسعه مدارهای الکترونیکی، PCB، سیستم‌های embedded و ابزارهای پیکربندی میکروکنترلر.
+
 - کانال تلگرام: [https://t.me/Memar_Electronic](https://t.me/Memar_Electronic)
 - پیج اینستاگرام: [https://www.instagram.com/Memar.Electronic](https://www.instagram.com/Memar.Electronic)
-
-[مشاهده سایر آموزش‌ها](https://github.com/MEMAR-ELECTRONIC-SANAT)
+- GitHub: [MEMAR-ELECTRONIC-SANAT](https://github.com/MEMAR-ELECTRONIC-SANAT)
