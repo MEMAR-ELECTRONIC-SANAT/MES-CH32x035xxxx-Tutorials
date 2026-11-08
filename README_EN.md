@@ -97,12 +97,15 @@ The following images are selected from the repository's [Images](./Images/) fold
 
 [View all images in the Images folder](./Images/)
 
-## Prepared and Compiled by
+## تهیه و تدوین
 
-**MEMAR ELECTRONIC SANAT (MES)**
+**معمار الکترونیک صنعت**\
+ **MEMAR ELECTRONIC SANAT (MES)**
 
-Electronics design and development, PCB design, embedded systems, and microcontroller configuration tools.
+همراه شما در مسیر طراحی و ساخت مدارهای مطمئن
 
-- Telegram: [https://t.me/Memar_Electronic](https://t.me/Memar_Electronic)
-- Instagram: [https://www.instagram.com/Memar.Electronic](https://www.instagram.com/Memar.Electronic)
+طراحی و توسعه مدارهای الکترونیکی، PCB، سیستم‌های embedded و ابزارهای پیکربندی میکروکنترلر.
+
+- کانال تلگرام: [https://t.me/Memar_Electronic](https://t.me/Memar_Electronic)
+- پیج اینستاگرام: [https://www.instagram.com/Memar.Electronic](https://www.instagram.com/Memar.Electronic)
 - GitHub: [MEMAR-ELECTRONIC-SANAT](https://github.com/MEMAR-ELECTRONIC-SANAT)
