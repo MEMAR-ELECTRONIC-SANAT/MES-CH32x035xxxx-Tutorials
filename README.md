@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="360" alt="MES Animated Logo">
+</p>
+
 # راهنمای طراحی سخت‌افزار CH32X035C8T6
 
 <p align="center">
