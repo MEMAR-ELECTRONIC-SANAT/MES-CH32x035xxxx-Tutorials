@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="360" alt="MES Animated Logo">
+
 </p>
 
 # راهنمای طراحی سخت‌افزار CH32X035C8T6
@@ -15,7 +15,6 @@
 این مخزن شامل مستندات و منابع فارسی و انگلیسی مرتبط با طراحی سخت‌افزار و استفاده از میکروکنترلر **CH32X035C8T6** است. هدف، ارائه مرجعی کاربردی برای بررسی معماری و پایه‌ها، طراحی مدار و پیاده‌سازی سخت‌افزار در پروژه‌های الکترونیکی و صنعتی است.
 
 </div>
-
 
 <p align="center">
   <img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="CH32X035C8T6 Hardware Design Guide">
@@ -42,7 +41,6 @@
 - قالب: PDF
 
 [Download English PDF](./MES-CH32X035C8T6_Hardware_Design_Guide-EN%20v1_6%20.pdf)
-
 
 <p align="center">
   <img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="CH32X035C8T6 Hardware Design Topics">
@@ -123,7 +121,6 @@ MES-CH32x035xxxx-Tutorials/
   <img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider">
 </p>
 
-
 <p align="center">
   <img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Embedded Engineering Resources">
 </p>
@@ -141,7 +138,8 @@ MES-CH32x035xxxx-Tutorials/
 - پیج اینستاگرام: [https://www.instagram.com/Memar.Electronic](https://www.instagram.com/Memar.Electronic)
 - GitHub: [MEMAR-ELECTRONIC-SANAT](https://github.com/MEMAR-ELECTRONIC-SANAT)
 
-
 <p align="center">
   <img src="Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES">
 </p>
+
+![MES Animated Logo](Images/GitHub-Assets/MES_Animated_Logo_640x480.svg)
