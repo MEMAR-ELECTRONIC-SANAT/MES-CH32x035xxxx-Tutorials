@@ -1,115 +1,163 @@
 <p align="center">
-  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="360" alt="MES Animated Logo">
+  <img src="Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MEMAR ELECTRONIC SANAT — CH32X035C8T6 Hardware Design Guide">
+</p>
+
+<p align="center">
+  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="240" alt="MES Animated Logo">
 </p>
 
 # CH32X035C8T6 Hardware Design Guide
 
-[🇮🇷 فارسی](./README.md) | [🇬🇧 English](./README_EN.md)
+<p align="center">
+  <a href="./README.md">🇮🇷 فارسی</a> | <strong>🇬🇧 English</strong>
+</p>
 
-This repository contains Persian and English documentation and resources related to hardware design and using the **CH32X035C8T6** microcontroller. It is intended as a practical reference for reviewing the MCU architecture and pin functions, designing circuits, and implementing hardware in electronic and industrial projects.
+<p align="center">
+  <img src="Images/CH32X035C8T6%20Hardware%20Design%20Guide.jpg" width="72%" alt="CH32X035C8T6 Hardware Design Guide cover">
+</p>
+
+This repository provides bilingual technical documentation and visual resources for hardware design with the **WCH CH32X035C8T6** microcontroller. The material is intended to help hardware designers and embedded developers understand the device, build a reliable minimum system, and apply it in practical and industrial electronic projects.
+
+<img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES divider">
 
 ## 📘 Main Documentation
 
-### Persian Edition
+The complete hardware design guide is available in Persian and English as PDF documents.
 
-**MES-CH32X035C8T6 Hardware Design Guide – Persian**
+| Edition | Version | Language | Format | File |
+|---|---:|---|---|---|
+| Persian | **v1.6** | Persian | PDF | [Download Persian Guide](./MES-CH32X035C8T6_Hardware_Design_Guide-FA%20v1_6%20.pdf) |
+| English | **v1.6** | English | PDF | [Download English Guide](./MES-CH32X035C8T6_Hardware_Design_Guide-EN%20v1_6%20.pdf) |
 
-- Version: **v1.6**
-- Language: Persian
-- Format: PDF
+## 🎯 Guide Contents
 
-[Download Persian PDF](./MES-CH32X035C8T6_Hardware_Design_Guide-FA%20v1_6%20.pdf)
+The guide covers the following hardware and development topics:
 
-### English Edition
-
-**MES-CH32X035C8T6 Hardware Design Guide – English**
-
-- Version: **v1.6**
-- Language: English
-- Format: PDF
-
-[Download English PDF](./MES-CH32X035C8T6_Hardware_Design_Guide-EN%20v1_6%20.pdf)
-
-## 🎯 Guide Topics
-
-The guide covers topics related to microcontroller hardware design, including:
-
-- Introduction to the **CH32X035C8T6** microcontroller architecture
-- Pinout and alternate-function overview
-- Power, clock, reset, programming, and debugging pins
-- Minimum circuit design and hardware connections
-- Peripheral component selection and circuit implementation considerations
-- Practical PCB design notes and industrial application considerations
-- Initial examples and code based on the **WCH Standard Peripheral Library**
+- **MCU overview:** device architecture and key features of the CH32X035C8T6.
+- **Pinout and pin functions:** pin assignment and alternate-function considerations.
+- **Power supply:** supply connections and hardware design considerations.
+- **Clock and reset:** clock-source and reset-circuit implementation.
+- **Programming and debugging:** relevant interfaces and practical connection guidance.
+- **Minimum hardware system:** essential connections and supporting components.
+- **Schematic and PCB design:** layout and implementation considerations for a reliable board.
+- **Industrial applications:** hardware considerations for practical electronic systems.
+- **Software bring-up:** introductory examples based on the WCH Standard Peripheral Library.
 
 ## 🧰 Development Tools
 
-- **MounRiver Studio** – Development and programming environment
-- **WCH-Link** – Programming and debugging tool
-- **WCH Standard Peripheral Library** – Standard library for peripheral initialization and control
-- Schematic and PCB design software, as required by the project
+| Tool / Resource | Purpose |
+|---|---|
+| **MounRiver Studio** | Development environment for building and debugging firmware |
+| **WCH-Link** | Programming and debugging hardware |
+| **WCH Standard Peripheral Library** | Peripheral initialization and control |
+| **Schematic and PCB CAD tools** | Circuit capture, PCB layout, and design verification |
 
-## 🔗 Resources, Tools, and Quick Troubleshooting
-
-### Table 9-1 — Official WCH Resources
+## 🔗 Official Resources and Further Reading
 
 | Resource | Description | Link |
 |---|---|---|
-| CH32X035DS0 Datasheet (V2.3) | Electrical specifications and device characteristics | [Datasheet page](https://www.wch.cn/downloads/CH32X035DS0_PDF.html) |
-| CH32X035RM Reference Manual | MCU registers and peripheral operation details | [Reference Manual page](https://www.wch.cn/downloads/CH32X035RM_PDF.html) |
-| EVT package (examples + library) | Software examples and peripheral library | [Download CH32X035EVT](https://www.wch.cn/downloads/CH32X035EVT_ZIP.html) |
-| MounRiver Studio | GCC-based development environment | [MounRiver website](https://www.mounriver.com/) |
-| WCH-Link and WCH-LinkUtility | Programming and debugging through SDI; related tools are included in official WCH packages | [WCH tools](https://www.wch-ic.com/downloads/category/30.html?page=3) |
-| openwch/ch32x035 on GitHub | Examples, PIOC, and project news/updates | [GitHub repository](https://github.com/openwch/ch32x035) |
-| WCHISPTool | Official USB or UART MCU programming tool, including the CH32X03x family | [Download WCHISPTool](https://www.wch-ic.com/downloads/WCHISPTool_Setup_exe.html) |
-| wchisp | Open-source Rust-based ISP tool for USB/UART ISP; separate from WCH-Link | [ch32-rs/wchisp repository](https://github.com/ch32-rs/wchisp) |
+| CH32X035DS0 Datasheet (V2.3) | Electrical specifications and device characteristics | [WCH Datasheet](https://www.wch.cn/downloads/CH32X035DS0_PDF.html) |
+| CH32X035RM Reference Manual | Registers and peripheral operation | [WCH Reference Manual](https://www.wch.cn/downloads/CH32X035RM_PDF.html) |
+| CH32X035EVT | Official examples and peripheral library package | [Download EVT](https://www.wch.cn/downloads/CH32X035EVT_ZIP.html) |
+| MounRiver Studio | MCU development environment | [Official Website](https://www.mounriver.com/) |
+| WCH-Link tools | Programming and debugging utilities | [WCH Tools](https://www.wch-ic.com/downloads/category/30.html?page=3) |
+| openwch/ch32x035 | Official/community code repository and examples | [GitHub Repository](https://github.com/openwch/ch32x035) |
+| WCHISPTool | USB/UART ISP programming utility | [Download WCHISPTool](https://www.wch-ic.com/downloads/WCHISPTool_Setup_exe.html) |
+| ch32-rs/wchisp | Open-source Rust-based USB/UART ISP tool; separate from WCH-Link | [GitHub Repository](https://github.com/ch32-rs/wchisp) |
+
+## 🖼️ Guide Preview and Reference Images
+
+The following images are embedded directly from the repository's `Images` directory. They provide a visual overview of the guide and selected material.
+
+### Guide cover and contents
+
+<p align="center">
+  <img src="Images/CH32X035C8T6%20Hardware%20Design%20Guide.jpg" width="70%" alt="Hardware design guide cover">
+</p>
+
+<p align="center">
+  <img src="Images/Table%20of%20Contents%20FA.jpg" width="70%" alt="Persian table of contents">
+</p>
+
+### Hardware design and device reference
+
+<p align="center">
+  <img src="Images/CH32X035C8T6-01.jpg" width="80%" alt="CH32X035C8T6 hardware reference image 1">
+</p>
+
+<p align="center">
+  <img src="Images/CH32X035C8T6-02.jpg" width="80%" alt="CH32X035C8T6 hardware reference image 2">
+</p>
+
+<p align="center">
+  <img src="Images/CH32X035C8T6-03.jpg" width="80%" alt="CH32X035C8T6 hardware reference image 3">
+</p>
+
+### Selected pages from the guide
+
+| Preview | Preview |
+|---|---|
+| <img src="Images/sshot-0.jpg" width="100%" alt="Guide preview 0"> | <img src="Images/sshot-1.jpg" width="100%" alt="Guide preview 1"> |
+| <img src="Images/sshot-2.jpg" width="100%" alt="Guide preview 2"> | <img src="Images/sshot-3.jpg" width="100%" alt="Guide preview 3"> |
+| <img src="Images/sshot-4.jpg" width="100%" alt="Guide preview 4"> | <img src="Images/sshot-5.jpg" width="100%" alt="Guide preview 5"> |
+| <img src="Images/sshot-6.jpg" width="100%" alt="Guide preview 6"> | <img src="Images/sshot-7.jpg" width="100%" alt="Guide preview 7"> |
+| <img src="Images/sshot-8.jpg" width="100%" alt="Guide preview 8"> | <img src="Images/sshot-9.jpg" width="100%" alt="Guide preview 9"> |
+| <img src="Images/sshot-10.jpg" width="100%" alt="Guide preview 10"> | <img src="Images/sshot-11.jpg" width="100%" alt="Guide preview 11"> |
+| <img src="Images/sshot-12.jpg" width="100%" alt="Guide preview 12 (JPEG)"> | <img src="Images/sshot-12.png" width="100%" alt="Guide preview 12 (PNG)"> |
+
+[Browse all image assets](./Images/)
+
+<img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES divider">
 
 ## 📂 Repository Structure
 
-```
+```text
 MES-CH32x035xxxx-Tutorials/
 ├── README.md
 ├── README_EN.md
 ├── MES-CH32X035C8T6_Hardware_Design_Guide-FA v1_6 .pdf
 ├── MES-CH32X035C8T6_Hardware_Design_Guide-EN v1_6 .pdf
 └── Images/
-    ├── sshot-0.jpg
-    ├── sshot-1.jpg
-    └── ...
+    ├── CH32X035C8T6 Hardware Design Guide.jpg
+    ├── CH32X035C8T6-01.jpg
+    ├── CH32X035C8T6-02.jpg
+    ├── CH32X035C8T6-03.jpg
+    ├── Table of Contents FA.jpg
+    ├── sshot-0.jpg ... sshot-12.jpg
+    ├── sshot-12.png
+    └── GitHub-Assets/
+        ├── MES-Divider.svg
+        ├── MES-Hero-Banner.svg
+        ├── MES-Project-Card.svg
+        ├── MES-Section-Header.svg
+        ├── MES-Status-Strip.svg
+        ├── MES-Thank-You-Footer.svg
+        └── MES_Animated_Logo_640x480.svg
 ```
 
-## ⚠️ Important Notes
+## ⚠️ Design Notes
 
-- Before designing a circuit, verify electrical values and pin limitations against the device datasheet and official documentation.
-- Pin numbers and alternate functions may vary depending on the package and exact microcontroller model.
-- Images in this repository supplement the PDF documentation. Refer to the Persian or English guide for complete details.
+- Always verify electrical limits, absolute maximum ratings, and recommended operating conditions against the latest official datasheet.
+- Confirm the exact package and device variant before assigning pins or alternate functions.
+- Treat the images in this repository as visual supplements; use the PDF guides and official WCH documentation for complete technical details.
+- Check the current WCH tool and library versions before starting a new design.
 
----
+## Prepared and Maintained by
 
-## 🖼️ Reference Images and Diagrams
+**معمار الکترونیک صنعت**  
+**MEMAR ELECTRONIC SANAT (MES)**
 
-The following images are selected from the repository's [Images](./Images/) folder and displayed in this README.
+*Your partner in the design and development of reliable circuits.*
 
-| Image | Image |
-|---|---|
-| ![CH32X035 guide image 0](./Images/sshot-0.jpg) | ![CH32X035 guide image 1](./Images/sshot-1.jpg) |
-| ![CH32X035 guide image 2](./Images/sshot-2.jpg) | ![CH32X035 guide image 3](./Images/sshot-3.jpg) |
-| ![CH32X035 guide image 4](./Images/sshot-4.jpg) | ![CH32X035 guide image 5](./Images/sshot-5.jpg) |
-| ![CH32X035 guide image 6](./Images/sshot-6.jpg) | ![CH32X035 guide image 7](./Images/sshot-7.jpg) |
-| ![CH32X035 guide image 8](./Images/sshot-8.jpg) | ![CH32X035 guide image 9](./Images/sshot-9.jpg) |
-| ![CH32X035 guide image 10](./Images/sshot-10.jpg) | ![CH32X035 guide image 11](./Images/sshot-11.jpg) |
-
-[View all images in the Images folder](./Images/)
-
-## تهیه و تدوین
-
-**معمار الکترونیک صنعت**\
- **MEMAR ELECTRONIC SANAT (MES)**
-
-همراه شما در مسیر طراحی و ساخت مدارهای مطمئن
-
-طراحی و توسعه مدارهای الکترونیکی، PCB، سیستم‌های embedded و ابزارهای پیکربندی میکروکنترلر.
-
-- کانال تلگرام: [https://t.me/Memar_Electronic](https://t.me/Memar_Electronic)
-- پیج اینستاگرام: [https://www.instagram.com/Memar.Electronic](https://www.instagram.com/Memar.Electronic)
+- Telegram: [Memar Electronic](https://t.me/Memar_Electronic)
+- Instagram: [Memar.Electronic](https://www.instagram.com/Memar.Electronic)
 - GitHub: [MEMAR-ELECTRONIC-SANAT](https://github.com/MEMAR-ELECTRONIC-SANAT)
+- Email: [Memari.h@gmail.com](mailto:Memari.h@gmail.com)
+
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you — MEMAR ELECTRONIC SANAT">
+</p>
+
+<p align="center">
+  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="220" alt="MES Animated Logo">
+</p>
